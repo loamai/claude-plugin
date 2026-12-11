@@ -1,0 +1,15 @@
+{
+  "name": "loam",
+  "description": "Loam's plugin for Claude: the Loam connector and skills for working with your team's Loam workspace.",
+  "owner": {
+    "name": "Loam",
+    "url": "https://getloam.co"
+  },
+  "plugins": [
+    {
+      "name": "loam",
+      "source": "./",
+      "description": "Use your team's Loam workspace from Claude."
+    }
+  ]
+}

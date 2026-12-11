@@ -1,0 +1,21 @@
+{
+  "name": "loam",
+  "version": "0.1.0",
+  "description": "Use your team's Loam workspace from Claude: search what the team knows, record decisions, and answer @mentions in the right Loam thread.",
+  "author": {
+    "name": "Loam",
+    "url": "https://getloam.co"
+  },
+  "homepage": "https://getloam.co/docs/claude",
+  "repository": "https://github.com/loamai/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "loam",
+    "team chat",
+    "knowledge",
+    "decisions",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://getloam.co/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

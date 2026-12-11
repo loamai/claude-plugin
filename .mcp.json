@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "loam": {
+      "type": "http",
+      "url": "https://mcp.getloam.co/api/mcp"
+    }
+  }
+}
