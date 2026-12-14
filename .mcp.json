@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "loam": {
+    "loam-chat": {
       "type": "http",
       "url": "https://mcp.getloam.co/api/mcp"
     }

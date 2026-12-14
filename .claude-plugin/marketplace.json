@@ -1,5 +1,5 @@
 {
-  "name": "loam",
+  "name": "loamchat",
   "description": "Loam's plugin for Claude: the Loam connector and skills for working with your team's Loam workspace.",
   "owner": {
     "name": "Loam",
@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "loam",
+      "name": "loamchat",
       "source": "./",
       "description": "Use your team's Loam workspace from Claude."
     }

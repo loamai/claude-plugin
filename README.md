@@ -18,14 +18,14 @@ It works in Claude (web, desktop and mobile), Cowork and Claude Code.
 
 ## Install
 
-In Claude, open **Customize › Plugins** (or **Settings › Connectors**), find **Loam** in the
+In Claude, open **Customize › Plugins** (or **Settings › Connectors**), find **Loam.chat** in the
 directory and add it. In Claude Code:
 
 ```bash
-claude plugin install loam --marketplace loamai/claude-plugin
+claude plugin install loamchat --marketplace loamai/claude-plugin
 ```
 
-Then run `/mcp`, choose `plugin:loam:loam` and sign in.
+Then run `/mcp`, choose `plugin:loamchat:loam-chat` and sign in.
 
 ## Privacy and terms
 
