@@ -22,10 +22,10 @@ In Claude, open **Customize › Plugins** (or **Settings › Connectors**), find
 directory and add it. In Claude Code:
 
 ```bash
-claude plugin install loamchat --marketplace loamai/claude-plugin
+claude plugin install loam-chat --marketplace loamai/claude-plugin
 ```
 
-Then run `/mcp`, choose `plugin:loamchat:loam-chat` and sign in.
+Then run `/mcp`, choose `plugin:loam-chat:loam-chat` and sign in.
 
 ## Privacy and terms
 
