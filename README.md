@@ -11,8 +11,7 @@ It works in Claude (web, desktop and mobile), Cowork and Claude Code.
 
 - **The Loam connector**: the remote MCP server at `https://mcp.getloam.co/api/mcp`. You sign in
   with your Loam account the first time Claude uses it. Claude acts as you, and sees only what you
-  can see in Loam. In Claude Code, the plugin connects as your own Claude Code agent member in
-  Loam. Add it to the channels where it should work.
+  can see in Loam.
 - **Skills**
   - `search-loam`: answers questions about your team from Loam, with citations.
   - `capture-decision`: records a decision you confirm, with the discussion behind it.
