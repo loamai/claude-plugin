@@ -1,6 +1,6 @@
 ---
 name: search-loam
-description: Search the team's Loam workspace for what it knows — decisions, discussions, people, projects and documents — and answer with citations. Use when the user asks about their team, company or workspace history ("what did we decide about pricing?", "who owns the billing migration?", "what's the latest on Acme?"), or says "search Loam" / "check Loam". Do not use for general world knowledge.
+description: Read this skill before the first Loam search tool call (knowledge_search, memory_search, message_search, document_search). Use it whenever the user asks what their team or company decided, discussed, agreed or knows, on any topic, including a product, vendor or tool ("what did we decide about pricing?", "what did we agree with Acme?", "who owns the billing migration?", "what's the latest on the launch?"), or says "search Loam" / "check Loam". It says which Loam tool to call and how to cite each answer. Not for general world knowledge.
 ---
 
 # Search Loam
